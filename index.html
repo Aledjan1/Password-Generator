@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Password Generator</h1>
+      <p class="subtitle">Create a random password</p>
+
+      <!-- Сгенерированный пароль -->
+      <div class="password-box">
+        <span id="password-output">Your password</span>
+        <button id="copy-btn" class="copy-btn">Copy</button>
+      </div>
+
+      <!-- Настройка длины пароля -->
+      <div class="length-section">
+        <div class="length-header">
+          <label for="password-length">Password length</label>
+          <span id="length-value">12</span>
+        </div>
+
+        <input type="range" id="password-length" min="4" max="32" value="12" />
+
+        <div class="range-labels">
+          <span>4</span>
+          <span>32</span>
+        </div>
+      </div>
+
+      <!-- Настройки символов -->
+      <div class="settings">
+        <h2>Password settings</h2>
+
+        <label class="option">
+          <input type="checkbox" id="uppercase" checked />
+          <span>Uppercase letters (A–Z)</span>
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="lowercase" checked />
+          <span>Lowercase letters (a–z)</span>
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="numbers" checked />
+          <span>Numbers (0–9)</span>
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="symbols" checked />
+          <span>Special characters (!@#$)</span>
+        </label>
+      </div>
+
+      <!-- Сообщение об ошибке -->
+      <p id="error-message" class="error-message"></p>
+
+      <!-- Кнопка генерации -->
+      <button id="generate-btn" class="generate-btn">Generate Password</button>
+
+      <!-- Сообщение о копировании -->
+      <p id="copy-message" class="copy-message"></p>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
