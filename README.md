@@ -82,6 +82,10 @@ This project was created for educational purposes. It uses `Math.random()`, whic
 
 GitHub: [aledjan1](https://github.com/aledjan1)
 
+## Live Demo 
+
+https://aledjan1.github.io/Password-Generator/
+
 ---
 
 Part of my JavaScript Learning Journey — building practical projects and improving my programming and problem-solving skills.
